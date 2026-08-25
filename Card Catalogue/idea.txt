@@ -1,0 +1,1 @@
+Create a system (most likely AI) that will allow for automatic splitting of tasks, assigning times to complete them all (learned), and dates on when to do them.
